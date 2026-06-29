@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: week10
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/week10
+    username: root
+    password: pw
